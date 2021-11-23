@@ -1,6 +1,6 @@
 ## Welcome!
 
-This is a mirror of the official readme located in the [LUG's Spectrum Forum](https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/star-citizen-on-linux-information-thread-readme)
+This is a mirror of the readme located in the [LUG's Spectrum Forum](https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/star-citizen-on-linux-information-thread-readme) and may end up out of date from time to time.  For the most up to date information, see the official readme located there.
 
 Join us! https://robertsspaceindustries.com/orgs/LUG
 
