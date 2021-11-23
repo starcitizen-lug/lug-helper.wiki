@@ -1,8 +1,8 @@
 ## Welcome!
 
-In this thread we collect the most relevant and up-to-date information about Star Citizen running on Linux!
-
 This is a mirror of the official readme located in the [LUG's Spectrum Forum](https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/star-citizen-on-linux-information-thread-readme)
+
+In this wiki we collect the most relevant and up-to-date information about Star Citizen running on Linux!
 
 ## Easy Anti-Cheat
 
