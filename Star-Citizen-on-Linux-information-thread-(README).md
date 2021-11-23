@@ -2,6 +2,8 @@
 
 This is a mirror of the official readme located in the [LUG's Spectrum Forum](https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/star-citizen-on-linux-information-thread-readme)
 
+Join us! https://robertsspaceindustries.com/orgs/LUG
+
 In this wiki we collect the most relevant and up-to-date information about Star Citizen running on Linux!
 
 ## Easy Anti-Cheat
@@ -115,6 +117,7 @@ If you do not use Lutris, you can use the Wine build as follows:
 For more information about runners, see:
 
 https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/information-how-to-deal-with-the-lutris-runners
+> Join the org to access Spectrum links: https://robertsspaceindustries.com/orgs/LUG
 
 ## LUG-Helper
 We have a helper script which can manage Lutris runners, check/set recommended settings such as vm.max_map_count and the system's open file descriptors limit, delete your Star Citizen USER directory while preserving keybinds, and delete shaders or dxvk cache for troubleshooting purposes. It can be downloaded from:
@@ -184,6 +187,8 @@ If using Lutris, configure Star Citizen (right-click -> Configure), go to Game o
 
 ## Workarounds For In-Game Bugs and Annoyances
 https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/known-workarounds-for-game-bugs-and-annoyances
+> Join the org to access Spectrum links: https://robertsspaceindustries.com/orgs/LUG
 
 ## Suggestions for a good gaming experience
 https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/information-how-to-get-a-good-experience-with-star
+> Join the org to access Spectrum links: https://robertsspaceindustries.com/orgs/LUG
