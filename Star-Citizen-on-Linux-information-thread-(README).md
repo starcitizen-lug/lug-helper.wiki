@@ -4,8 +4,6 @@ This is a mirror of the readme located in the [LUG's Spectrum Forum](https://rob
 
 Join us! https://robertsspaceindustries.com/orgs/LUG
 
-In this wiki we collect the most relevant and up-to-date information about Star Citizen running on Linux!
-
 ## Easy Anti-Cheat
 
 * We are currently waiting for more info from CIG
