@@ -4,18 +4,6 @@ In this thread we collect the most relevant and up-to-date information about Sta
 
 This is a mirror of the official readme located in the [LUG's Spectrum Forum](https://robertsspaceindustries.com/spectrum/community/LUG/forum/149/thread/star-citizen-on-linux-information-thread-readme)
 
-Contents:
-
-* Quick-Start Guide
-* Manual Installation
-* Performance tuning
-* Special LUG Wine builds
-* LUG-Helper
-* Other Tweaks
-* Common issues and solutions
-* Workarounds For In-Game Bugs and Annoyances
-* General behavior with the game
-
 ## Easy Anti-Cheat
 
 * We are currently waiting for more info from CIG
