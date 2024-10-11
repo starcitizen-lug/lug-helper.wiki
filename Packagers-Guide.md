@@ -1,6 +1,6 @@
 # Bundled Files
 - LICENSE
-- **lug-helper.sh**: The LUG Helper script
+- **lug-helper.sh**: The LUG Helper script. Typically installed into `/usr/bin/`
 - **lug-logo.png**: Logo for the script. Should be installed into `/usr/share/icons/hicolor/256x256/apps/`
 - README.md
 - **rsi-launcher.png**: RSI Launcher icon. Should be installed into `/usr/share/icons/hicolor/256x256/apps/`
