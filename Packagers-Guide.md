@@ -5,4 +5,4 @@
 - README.md
 - **rsi-launcher.png**: RSI Launcher icon. Should be installed into `/usr/share/icons/hicolor/256x256/apps/`
 - **lib/lutris-starcitizen.json**: Lutris install json. Should be installed into `/usr/share/lug-helper/`
-- **lib/sc-launcher.sh**: Game launch script for non-lutris installs. Should be installed into `/usr/share/lug-helper/`
+- **lib/sc-launch.sh**: Game launch script for non-lutris installs. Should be installed into `/usr/share/lug-helper/`
