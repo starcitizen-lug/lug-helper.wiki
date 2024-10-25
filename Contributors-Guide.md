@@ -1,6 +1,7 @@
 # Contributors' Guide
 
-This document seeks to provide a high level overview of the Helper's functions
+This document seeks to provide a high level overview of the Helper's functions.  
+Helper version: 3.1
 
 ## Setup
 > [!note]
