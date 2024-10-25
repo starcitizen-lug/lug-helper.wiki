@@ -33,8 +33,6 @@ This document seeks to provide a high level overview of the Helper's functions
 * lutris_check() 
 * lutris_detect() 
 * wine_check() 
-* winetricks_check() 
-* winetricks_update() 
 * memory_check() 
 * avx_check() 
 * mapcount_check() 
@@ -51,8 +49,9 @@ This document seeks to provide a high level overview of the Helper's functions
 
 #### Main download managers
 * download_manage() 
-* runner_manage() 
-* dxvk_manage() 
+* runner_manage_wine() 
+* runner_manage_lutris() 
+* dxvk_manage_lutris() 
 
 #### Auxiliary download functions
 * download_select_install() 
@@ -72,6 +71,7 @@ This document seeks to provide a high level overview of the Helper's functions
 * maintenance_menu() 
 
 #### Auxiliary maintenance functions
+* version_menu() 
 * set_version() 
 * switch_prefix() 
 * rm_userdir() 
@@ -87,6 +87,8 @@ This document seeks to provide a high level overview of the Helper's functions
 
 * install_game_lutris() 
 * install_game_wine() 
+* download_wine() 
+* download_winetricks() 
 * install_powershell() 
 
 ## Helper helper functions
