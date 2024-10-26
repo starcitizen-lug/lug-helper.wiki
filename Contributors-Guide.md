@@ -34,6 +34,7 @@ Helper version: 3.1
 * lutris_check() 
 * lutris_detect() 
 * wine_check() 
+* get_file_arch() 
 * memory_check() 
 * avx_check() 
 * mapcount_check() 
