@@ -1,4 +1,3 @@
-# Code Structure and Overview
 What follows is a high level overview of the Helper's functions as of LUG Helper Version 4.3
 
 ## Setup
