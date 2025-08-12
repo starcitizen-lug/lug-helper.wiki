@@ -1,10 +1,11 @@
 **This is a high level overview of the Helper's functions as of LUG Helper Version 4.3**
 
 ## Setup
-The setup portion at the top of the script:
-- Performs dependency checks
-- Initializes variables
-- Sets configuration options for the rest of the script
+> [!note]
+> The setup portion at the top of the script:
+> - Performs dependency checks
+> - Initializes variables
+> - Sets configuration options for the rest of the script
 
 ## Helper abstractions
 > [!note]
