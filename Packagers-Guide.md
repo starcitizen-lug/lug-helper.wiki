@@ -1,4 +1,4 @@
-# Bundled Files
+## Bundled Files
 - LICENSE
 - **lug-helper.sh**: The LUG Helper script. Should be installed into `/usr/bin/`
 - **lug-logo.png**: Logo for the script. Should be installed into `/usr/share/icons/hicolor/256x256/apps/`
