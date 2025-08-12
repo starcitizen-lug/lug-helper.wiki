@@ -1,4 +1,4 @@
-What follows is a high level overview of the Helper's functions as of LUG Helper Version 4.3
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.3**
 
 ## Setup
 The setup portion at the top of the script:
