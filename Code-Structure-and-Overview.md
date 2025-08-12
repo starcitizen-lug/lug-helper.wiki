@@ -1,11 +1,11 @@
-# Contributors' Guide
-
-This document seeks to provide a high level overview of the Helper's functions.  
-Helper version: 3.1
+# Code Structure and Overview
+What follows is a high level overview of the Helper's functions as of LUG Helper Version 4.3
 
 ## Setup
-> [!note]
-> The setup portion of the script performs dependency checks, initializes variables, and sets configuration options for the rest of the script
+The setup portion at the top of the script:
+- Performs dependency checks
+- Initializes variables
+- Sets configuration options for the rest of the script
 
 ## Helper abstractions
 > [!note]
@@ -16,7 +16,8 @@ Helper version: 3.1
 
 #### Messaging and menu building
 * debug_print() 
-* message() 
+* message()
+* progress_bar() 
 * menu() 
 * menu_loop_done() 
 
@@ -31,10 +32,7 @@ Helper version: 3.1
 * preflight_check() 
 
 #### Auxiliary preflight check functions
-* lutris_check() 
-* lutris_detect() 
 * wine_check() 
-* get_file_arch() 
 * memory_check() 
 * avx_check() 
 * mapcount_check() 
@@ -52,8 +50,6 @@ Helper version: 3.1
 #### Main download managers
 * download_manage() 
 * runner_manage_wine() 
-* runner_manage_lutris() 
-* dxvk_manage_lutris() 
 
 #### Auxiliary download functions
 * download_select_install() 
@@ -61,7 +57,7 @@ Helper version: 3.1
 * download_select_delete() 
 * download_delete() 
 * post_download() 
-* get_lutris_dirs() 
+* download_file() 
 * lutris_restart() 
 * download_file() 
 
@@ -73,12 +69,10 @@ Helper version: 3.1
 * maintenance_menu() 
 
 #### Auxiliary maintenance functions
-* version_menu() 
-* set_version() 
-* switch_prefix() 
-* rm_userdir() 
-* rm_shaders() 
-* rm_dxvkcache() 
+* switch_prefix()
+* update_launcher()
+* call_launch_script()
+* edit_wine_launch_script() 
 * display_dirs() 
 * display_wiki() 
 * reset_helper() 
@@ -87,15 +81,15 @@ Helper version: 3.1
 > [!note]
 > These functions handle game installation
 
-* install_game_lutris() 
 * install_game_wine() 
 * download_wine() 
 * download_winetricks() 
-* install_powershell() 
+* install_powershell()
+* dxvk_update_wine() 
 
 ## Helper helper functions
 > [!note]
-> Most of these functions perform actions needed by the Helper
+> These helper functions perform actions needed by the Helper
 
 * format_urls() 
 * get_latest_release() 
