@@ -32,7 +32,6 @@
 * preflight_check() 
 
 #### Auxiliary preflight check functions
-* wine_check() 
 * memory_check() 
 * avx_check() 
 * mapcount_check() 
@@ -49,7 +48,7 @@
 
 #### Main download managers
 * download_manage() 
-* runner_manage_wine() 
+* runner_manage() 
 
 #### Auxiliary download functions
 * download_select_install() 
@@ -57,8 +56,6 @@
 * download_select_delete() 
 * download_delete() 
 * post_download() 
-* download_file() 
-* lutris_restart() 
 * download_file() 
 
 ## Maintenance menu functions
@@ -70,29 +67,47 @@
 
 #### Auxiliary maintenance functions
 * switch_prefix()
-* update_launcher()
+* update_launch_script()
+* edit_launch_script()
 * call_launch_script()
-* edit_wine_launch_script() 
+* install_powershell
+* reinstall_rsi_launcher
 * display_dirs() 
 * display_wiki() 
 * reset_helper() 
+
+## DXVK menu functions
+> [!note]
+> The DXVK menu is managed by one main function. It calls several auxiliary functions to perform its various actions
+
+#### Main maintenance menu
+* dxvk_menu() 
+
+#### Auxiliary maintenance functions
+* install_dxvk()
+* install_standard_dxvk()
+* install_async_dxvk()
+* install_dxvk_nvapi
 
 ## Install functions
 > [!note]
 > These functions handle game installation
 
-* install_game_wine() 
+* install_game() 
 * download_wine() 
 * download_winetricks() 
-* install_powershell()
-* dxvk_update_wine() 
+* download_rsi_installer()
 
 ## Helper helper functions
 > [!note]
 > These helper functions perform actions needed by the Helper
 
-* format_urls() 
+* get_current_runner()
+* set_latest_rsi_installer()
+* set_latest_default_runner()
+* set_latest_winetricks()
 * get_latest_release() 
+* format_urls() 
 * referral_randomizer() 
 * quit() 
 
