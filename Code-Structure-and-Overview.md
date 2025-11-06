@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.3**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.6**
 
 ## Setup
 > [!note]
@@ -70,8 +70,8 @@
 * update_launch_script()
 * edit_launch_script()
 * call_launch_script()
-* install_powershell
-* reinstall_rsi_launcher
+* install_powershell()
+* reinstall_rsi_launcher()
 * display_dirs() 
 * display_wiki() 
 * reset_helper() 
@@ -87,13 +87,14 @@
 * install_dxvk()
 * install_standard_dxvk()
 * install_async_dxvk()
-* install_dxvk_nvapi
+* install_dxvk_nvapi()
 
 ## Install functions
 > [!note]
 > These functions handle game installation
 
 * install_game() 
+* create_desktop_files() 
 * download_wine() 
 * download_winetricks() 
 * download_rsi_installer()
