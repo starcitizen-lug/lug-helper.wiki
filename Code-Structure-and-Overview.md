@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.6**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.7**
 
 ## Setup
 > [!note]
@@ -95,6 +95,7 @@
 
 * install_game() 
 * create_desktop_files() 
+* copy_icons() 
 * download_wine() 
 * download_winetricks() 
 * download_rsi_installer()
