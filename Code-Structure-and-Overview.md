@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.7**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.8**
 
 ## Setup
 > [!note]
@@ -36,7 +36,6 @@
 * avx_check() 
 * mapcount_check() 
 * mapcount_set() 
-* mapcount_once() 
 * mapcount_confirm() 
 * filelimit_check() 
 * filelimit_set() 
