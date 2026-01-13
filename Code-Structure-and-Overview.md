@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.8**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.9**
 
 ## Setup
 > [!note]
@@ -109,7 +109,7 @@
 * set_latest_winetricks()
 * get_latest_release() 
 * format_urls() 
-* referral_randomizer() 
+* about_info()
 * quit() 
 
 ## Main
