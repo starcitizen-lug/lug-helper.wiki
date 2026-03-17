@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.9**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.11**
 
 ## Setup
 > [!note]
@@ -69,6 +69,7 @@
 * update_launch_script()
 * edit_launch_script()
 * call_launch_script()
+* create_joystick_rules()
 * install_powershell()
 * reinstall_rsi_launcher()
 * display_dirs() 
