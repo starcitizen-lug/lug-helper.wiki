@@ -75,6 +75,7 @@
 * display_dirs() 
 * display_wiki() 
 * reset_helper() 
+* uninstall_game() 
 
 ## DXVK menu functions
 > [!note]
