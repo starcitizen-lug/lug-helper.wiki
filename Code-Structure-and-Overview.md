@@ -73,6 +73,7 @@
 * install_powershell()
 * reinstall_rsi_launcher()
 * display_dirs() 
+* show_logs()
 * display_wiki() 
 * reset_helper() 
 * uninstall_game() 
