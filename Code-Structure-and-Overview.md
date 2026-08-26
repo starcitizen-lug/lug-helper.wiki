@@ -1,4 +1,4 @@
-**This is a high level overview of the Helper's functions as of LUG Helper Version 4.14**
+**This is a high level overview of the Helper's functions as of LUG Helper Version 4.17**
 
 ## Setup
 > [!note]
@@ -110,6 +110,7 @@
 
 * get_current_runner()
 * set_latest_rsi_installer()
+* set_latest_rsi_rc_installer()
 * set_latest_default_runner()
 * set_latest_winetricks()
 * get_latest_release() 
